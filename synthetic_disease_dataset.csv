@@ -1,0 +1,151 @@
+disease,anxiety and nervousness,depression,shortness of breath,insomnia,chest tightness,palpitations,dizziness,cough,nausea,vomiting
+depression,1,0,1,0,0,0,1,0,0,1
+depression,1,1,1,1,0,1,0,0,1,0
+panic disorder,1,0,0,1,1,0,0,1,1,1
+panic disorder,0,0,0,1,0,1,1,0,0,1
+kidney disease,0,1,0,0,0,1,1,0,0,1
+depression,1,1,1,0,1,1,1,1,1,1
+diabetes,0,0,0,1,1,0,1,0,0,0
+depression,1,1,1,0,1,0,1,1,0,1
+migraine,1,0,1,0,1,0,0,1,1,1
+migraine,1,0,0,0,1,1,1,0,0,1
+migraine,1,0,1,0,1,0,1,0,1,0
+hypertension,0,1,1,0,1,0,0,0,1,1
+heart disease,0,0,0,0,0,0,1,0,1,1
+allergy,1,1,0,1,0,1,1,1,0,0
+migraine,0,1,1,0,1,1,1,0,0,0
+kidney disease,0,0,0,1,0,0,0,1,0,1
+anxiety,1,0,1,1,1,0,1,1,1,1
+kidney disease,0,1,1,0,1,0,0,1,1,1
+hypertension,1,0,1,0,0,0,1,0,0,1
+anxiety,0,0,1,0,1,1,1,0,0,0
+heart disease,1,1,0,0,0,1,1,0,1,1
+asthma,0,1,0,0,0,1,1,1,1,0
+hypertension,1,1,0,1,0,1,0,1,0,0
+hypertension,1,1,1,0,0,0,1,0,1,1
+migraine,0,0,1,1,1,0,0,1,1,1
+kidney disease,0,1,0,0,0,1,0,1,0,0
+diabetes,1,1,0,0,0,1,0,0,0,1
+heart disease,0,0,0,1,1,0,1,0,0,0
+kidney disease,1,1,1,1,0,0,1,1,0,1
+heart disease,0,1,0,1,0,1,1,1,1,0
+depression,0,0,0,0,0,0,0,0,0,0
+panic disorder,1,1,0,1,1,0,0,0,1,0
+depression,0,0,0,1,0,1,1,1,0,0
+anxiety,0,1,1,1,0,1,1,1,0,0
+heart disease,1,1,1,0,0,1,1,0,1,1
+depression,0,1,0,1,0,0,1,0,1,1
+migraine,1,1,1,1,1,0,0,0,1,0
+heart disease,1,1,1,1,0,1,1,1,0,1
+migraine,1,1,1,1,1,0,0,1,0,1
+diabetes,1,0,1,0,0,1,0,1,0,1
+allergy,1,0,0,0,0,1,1,0,0,1
+heart disease,0,1,1,0,1,0,1,0,0,1
+diabetes,0,1,0,0,0,0,1,1,1,0
+allergy,0,0,0,0,1,1,0,0,1,0
+heart disease,1,1,0,0,0,0,1,0,1,0
+asthma,1,1,1,0,0,1,0,0,0,1
+anxiety,0,0,0,0,1,1,1,0,0,0
+hypertension,1,0,1,1,1,1,1,0,0,1
+hypertension,0,0,1,1,1,1,1,1,1,0
+allergy,0,0,0,0,0,0,0,1,0,1
+depression,1,0,1,1,0,1,0,1,0,0
+anxiety,0,1,0,1,0,0,0,0,0,0
+kidney disease,0,1,1,1,0,1,1,1,0,0
+depression,1,0,1,0,1,0,0,1,0,0
+hypertension,0,0,0,0,1,0,0,1,1,1
+hypertension,1,0,0,0,1,1,0,1,1,1
+asthma,0,1,0,1,1,1,1,1,1,0
+heart disease,0,1,1,1,1,1,0,0,1,1
+migraine,1,0,1,0,0,1,0,0,1,0
+diabetes,1,0,1,1,0,0,0,1,1,0
+allergy,1,0,1,0,1,1,1,0,1,0
+panic disorder,1,0,0,1,1,1,1,0,0,0
+asthma,0,1,1,0,0,0,1,0,1,0
+heart disease,0,1,1,0,0,1,1,1,1,1
+migraine,1,0,0,0,0,0,0,0,1,0
+panic disorder,1,1,0,0,0,0,0,1,1,1
+asthma,0,1,0,1,0,1,1,0,1,0
+hypertension,1,0,1,1,0,0,0,0,0,0
+kidney disease,1,1,1,0,1,0,0,1,0,0
+anxiety,0,0,1,0,1,1,1,0,1,0
+hypertension,0,1,1,1,1,0,0,1,1,1
+kidney disease,1,1,0,0,1,0,1,0,1,1
+kidney disease,0,0,0,0,1,1,1,1,0,0
+kidney disease,1,1,0,0,1,1,1,1,1,1
+allergy,0,1,1,0,1,1,1,1,0,1
+depression,1,1,1,0,0,0,0,1,0,0
+panic disorder,1,1,0,1,0,0,0,1,0,0
+heart disease,1,1,0,0,0,0,0,0,0,0
+heart disease,1,1,0,1,0,1,0,0,1,1
+kidney disease,0,0,0,0,0,0,1,0,1,0
+diabetes,0,0,1,1,0,0,1,1,1,1
+hypertension,1,1,0,0,1,1,0,1,0,0
+kidney disease,0,1,0,0,1,1,0,1,0,0
+heart disease,1,0,0,1,0,0,0,1,1,1
+heart disease,1,0,1,0,1,0,0,1,1,0
+asthma,1,0,1,0,1,1,0,1,0,1
+diabetes,1,1,1,1,1,0,0,0,0,1
+migraine,1,1,1,1,0,1,0,1,0,1
+depression,1,0,0,0,0,1,0,0,0,0
+diabetes,1,0,1,0,0,1,1,0,0,0
+heart disease,1,0,0,0,0,1,1,0,0,1
+asthma,0,0,1,0,0,0,1,0,1,0
+hypertension,0,0,1,1,0,0,1,1,1,1
+panic disorder,1,1,1,0,1,0,0,0,0,1
+panic disorder,1,1,1,0,0,1,0,1,0,0
+kidney disease,0,1,0,0,1,0,0,0,0,1
+panic disorder,1,1,0,1,1,0,0,1,0,0
+heart disease,0,0,0,0,0,1,0,0,1,0
+migraine,1,1,0,0,1,0,1,0,0,1
+allergy,1,0,0,1,1,0,0,1,1,1
+diabetes,1,1,1,1,1,1,1,0,0,1
+depression,0,0,1,0,0,0,1,1,0,1
+migraine,1,1,1,0,1,0,1,0,1,0
+panic disorder,1,1,1,1,1,0,0,1,0,1
+allergy,0,1,0,0,1,1,0,1,1,0
+kidney disease,0,1,0,1,1,1,1,0,1,1
+hypertension,1,0,0,0,0,0,0,1,0,0
+migraine,0,1,1,1,0,1,1,1,0,1
+heart disease,1,0,0,0,0,1,0,0,0,0
+hypertension,0,1,1,0,0,1,1,0,0,1
+anxiety,0,1,0,1,1,1,0,0,0,0
+hypertension,0,0,0,0,1,0,0,0,1,0
+allergy,0,1,1,0,0,0,1,1,1,1
+depression,0,1,0,0,0,1,1,1,1,0
+asthma,0,1,0,0,0,1,1,0,1,0
+depression,0,1,0,0,0,1,1,1,1,1
+hypertension,0,0,0,0,0,1,1,1,1,0
+allergy,1,0,1,1,0,0,0,1,0,1
+asthma,1,1,0,1,0,1,0,1,0,1
+heart disease,0,1,0,1,0,0,1,1,1,1
+hypertension,1,0,1,1,1,1,1,1,1,1
+anxiety,0,1,1,1,1,0,0,0,0,1
+panic disorder,1,1,1,1,0,1,0,0,1,0
+anxiety,1,0,1,0,1,0,1,1,0,0
+allergy,0,0,1,0,1,1,0,1,1,1
+heart disease,0,1,0,1,0,0,1,1,0,1
+hypertension,0,0,1,1,1,0,0,1,1,0
+kidney disease,1,0,1,0,0,0,0,0,1,1
+heart disease,0,0,1,0,1,0,1,0,1,0
+migraine,0,1,1,0,0,0,1,0,1,0
+heart disease,1,1,0,1,1,1,1,0,0,1
+asthma,1,1,1,0,0,1,0,0,0,1
+anxiety,1,0,0,0,1,0,0,0,1,0
+diabetes,1,0,0,0,0,1,0,0,1,0
+panic disorder,0,1,0,1,1,0,0,1,1,0
+heart disease,1,1,1,1,0,1,0,0,0,1
+anxiety,0,1,1,1,1,0,0,1,0,0
+depression,1,0,1,1,1,1,0,0,1,1
+panic disorder,1,1,0,1,0,0,1,0,1,1
+depression,0,0,1,0,0,0,0,0,0,1
+diabetes,0,0,0,0,1,0,0,0,1,1
+panic disorder,0,0,1,0,0,0,0,0,1,0
+anxiety,0,0,0,0,1,1,0,1,1,1
+allergy,0,1,1,1,1,1,1,1,1,0
+asthma,0,0,1,0,0,0,0,1,1,0
+hypertension,1,1,0,0,0,0,1,1,1,1
+panic disorder,0,0,1,1,1,0,1,0,1,1
+hypertension,1,1,0,1,0,1,1,0,1,1
+anxiety,0,0,0,1,1,0,0,0,1,1
+allergy,1,0,0,0,1,0,0,0,0,1
